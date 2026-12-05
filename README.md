@@ -2,7 +2,7 @@
 
 A modern, responsive e-commerce storefront built with **React** and **Vite**. It is frontend-only: products, cart, orders and accounts are stored in the browser's LocalStorage, so there is no backend to set up.
 
-### 🔗 Live demo: [https://YOUR-PROJECT.vercel.app](https://YOUR-PROJECT.vercel.app)
+### 🔗 Live demo: [https://shopkart-three-self.vercel.app](https://shopkart-three-self.vercel.app/)
 
 ---
 
@@ -77,12 +77,9 @@ Open the local URL printed in the terminal (usually http://localhost:5173).
 
 ---
 
-## 🔐 Demo Credentials
+## 👥 Accounts
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Admin | `admin@shopkart.com` | `admin123` |
-| Customer | Register any new account | |
+Create your own customer account from the **Register** page to try the full shopping and checkout flow.
 
 ---
 
